@@ -1,0 +1,5 @@
+.vscode/
+__pycache__/
+*.pyc
+built_apps/
+*.tar.gz

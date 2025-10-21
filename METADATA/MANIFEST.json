@@ -1,0 +1,30 @@
+{
+    "app": {
+        "auto_start": true,
+        "date": "2025-10-14T08:58:35.773508",
+        "files": {
+            "csclient.py": "d854270f11d142bdc645517f5d76fced9ed670a8c2bbab038bc9692f7ee50baa",
+            "package.ini": "1d7d9aaf95b65abf52106c56468f6736ee0d0392cec128cbaba5e6eecfd08246",
+            "readme.md": "40664c6db8f9fc776efdc913bd67bf180b779e378511b82f36abe9ab45255895",
+            "speeding_alert.py": "295b732d920e272167be8ff74cd7f578ce52d357f4d8897a68cf91bee3ad44ac",
+            "speeding_alert_back.py": "6dd39818785a8cdd749b666cd8dad5524ec4a77f961d1423f8d4f30b7950d1a7",
+            "start.sh": "e8b487c7f7f26fbdf57532739697a7c6158bb66805f2ae64e3be21db697d9e93"
+        },
+        "firmware_major": 7,
+        "firmware_minor": 25,
+        "name": "speeding_alert",
+        "notes": "Send a custom NCM alert when GPS vehicle speed goes over 120kmh for more than 4 seconds. Alert contains Speed, Longitude, Latitude, Router Name",
+        "reboot": true,
+        "restart": true,
+        "uuid": "23732daa-e8dc-4dfc-b65a-72a8992b1110",
+        "vendor": "Cradlepoint",
+        "version_major": 1,
+        "version_minor": 1,
+        "version_patch": 0
+    },
+    "pmf": {
+        "version_major": 1,
+        "version_minor": 0,
+        "version_patch": 0
+    }
+}
